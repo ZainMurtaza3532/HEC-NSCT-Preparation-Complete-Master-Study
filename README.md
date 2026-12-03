@@ -12,6 +12,15 @@ Whether you are looking to download the complete **NSCT MCQs PDF** bank, underst
 
 ---
 
+## 🌐 Live HEC NSCT 2026 Study Portal
+
+**[Open the complete HEC NSCT Preparation 2026 study portal](https://zainmurtaza3532.github.io/HEC-NSCT-Preparation-Complete-Master-Study/)** for downloadable **HEC NSCT MCQs 2026**, NSCT past-papers-style practice, subject notes and 2170+ solved questions.
+
+- **Primary repository:** [ZainMurtaza3532/HEC-NSCT-Preparation-Complete-Master-Study](https://github.com/ZainMurtaza3532/HEC-NSCT-Preparation-Complete-Master-Study)
+- **Live website:** [HEC NSCT Preparation 2026 — 2170+ MCQs & Notes](https://zainmurtaza3532.github.io/HEC-NSCT-Preparation-Complete-Master-Study/)
+
+---
+
 ## 📌 Table of Contents
 
 - [What is the National Standardized Computing Test 2026?](#-what-is-the-national-standardized-computing-test-2026)

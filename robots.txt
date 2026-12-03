@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zainmurtaza3532.github.io/HEC-NSCT-Preparation-Complete-Master-Study/sitemap.xml
