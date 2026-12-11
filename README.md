@@ -75,21 +75,21 @@ The **National Standardized Computing Test 2026** evaluates candidates across 10
 
 ## 📥 Download NSCT MCQs PDF Files by Subject (Complete Master Study)
 
-All files below are located directly in the root directory of this repository. Click any link to view or download the complete **NSCT MCQs PDF** study guide for that subject:
+All files below are organized by HEC curriculum category and subject name. Click any link to view or download the complete **NSCT MCQs PDF** study guide for that subject:
 
 | Direct PDF Download Link | Official Subject Area | Weight | Questions | Core Topics & Syllabus Breakdown |
 |:---|:---|:---:|:---:|:---|
-| 🔗 [00-Master-Resources.pdf](./00-Master-Resources.pdf) | **Master Directory & Learning Hubs** | — | — | Curated YouTube playlists (English & Urdu/Hindi), interactive practice links, online coding platforms, and visualizer tools for all 10 subjects. |
-| 🔗 [01-Problem-Solving.pdf](./01-Problem-Solving.pdf) | **Problem Solving & Analytical Skills** | **20%** | **320** | Analytical reasoning, quantitative aptitude, sequence and pattern recognition, logical deductions, data interpretation, Venn diagrams, and syllogisms. |
-| 🔗 [02-Programming-Fundamentals.pdf](./02-Programming-Fundamentals.pdf) | **Programming Fundamentals** | **10%** | **240** | C++, Java & Python syntax, OOP pillars (Encapsulation, Inheritance, Polymorphism, Abstraction), pointer arithmetic, dynamic memory, recursion, and dry runs. |
-| 🔗 [03-Data-Structures-and-Algorithms.pdf](./03-Data-Structures-and-Algorithms.pdf) | **Data Structures & Algorithms** | **10%** | **243** | Arrays, Linked Lists, Stacks, Queues, Trees, Binary Search Trees, Heaps, Graphs (BFS/DFS, Dijkstra), Sorting algorithms, Asymptotic Big-O analysis, and DP. |
-| 🔗 [04-Databases.pdf](./04-Databases.pdf) | **Databases & SQL** | **10%** | **222** | Relational data models, SQL DDL/DML, complex multi-table Joins, Normalization (1NF through BCNF), Transactions, ACID properties, B-Tree Indexing, and ER diagrams. |
-| 🔗 [05-Software-Engineering.pdf](./05-Software-Engineering.pdf) | **Software Engineering** | **10%** | **206** | SDLC methodologies (Waterfall, Agile, Scrum, Kanban), Requirements Engineering, UML diagrams, Gang of Four (GoF) Design Patterns, Software Testing, and CI/CD. |
-| 🔗 [06-Web-Development.pdf](./06-Web-Development.pdf) | **Web Development** | **10%** | **242** | HTML5 semantic elements, CSS3 Flexbox/Grid, JavaScript ES6+ engine & Event Loop, DOM manipulation, HTTP/HTTPS methods & status codes, REST APIs, and Web Security. |
-| 🔗 [07-Computer-Networks-and-Cloud-Computing.pdf](./07-Computer-Networks-and-Cloud-Computing.pdf) | **Computer Networks & Cloud Computing** | **10%** | **190** | OSI 7-Layer and TCP/IP protocol suites, IPv4/IPv6 addressing & CIDR subnetting, Routing algorithms, TCP vs UDP, DNS, DHCP, and Cloud Service Models (IaaS, PaaS, SaaS). |
-| 🔗 [08-AI-Machine-Learning-and-Data-Analytics.pdf](./08-AI-Machine-Learning-and-Data-Analytics.pdf) | **AI, Machine Learning & Data Analytics** | **10%** | **221** | Search algorithms (A*, Minimax), Supervised vs Unsupervised learning, Evaluation metrics (Precision, Recall, F1, ROC-AUC), Overfitting/Underfitting, and Data Analysis with Pandas/NumPy. |
-| 🔗 [09-Operating-Systems.pdf](./09-Operating-Systems.pdf) | **Operating Systems** | **5%** | **133** | Processes vs Threads, CPU Scheduling (FCFS, SJF, Round Robin), Synchronization primitives, Deadlocks (Banker's Algorithm), Virtual Memory, and Paging. |
-| 🔗 [10-Cyber-Security.pdf](./10-Cyber-Security.pdf) | **Cyber Security** | **5%** | **155** | CIA Triad, Symmetric vs Asymmetric Cryptography (AES, RSA), Hashing (SHA, MD5), Network attacks (DDoS, MitM, Phishing), OWASP Top 10 vulnerabilities, and Firewalls. |
+| 🔗 [00-Master-Resources.pdf](./Subjects/Computing-Core/Master-Resources/00-Master-Resources.pdf) | **Master Directory & Learning Hubs** | — | — | Curated YouTube playlists (English & Urdu/Hindi), interactive practice links, online coding platforms, and visualizer tools for all 10 subjects. |
+| 🔗 [01-Problem-Solving.pdf](./Subjects/Computing-Core/Problem-Solving/01-Problem-Solving.pdf) | **Problem Solving & Analytical Skills** | **20%** | **320** | Analytical reasoning, quantitative aptitude, sequence and pattern recognition, logical deductions, data interpretation, Venn diagrams, and syllogisms. |
+| 🔗 [02-Programming-Fundamentals.pdf](./Subjects/Computing-Core/Programming-Fundamentals/02-Programming-Fundamentals.pdf) | **Programming Fundamentals** | **10%** | **240** | C++, Java & Python syntax, OOP pillars (Encapsulation, Inheritance, Polymorphism, Abstraction), pointer arithmetic, dynamic memory, recursion, and dry runs. |
+| 🔗 [03-Data-Structures-and-Algorithms.pdf](./Subjects/Computing-Core/Data-Structures/03-Data-Structures-and-Algorithms.pdf) | **Data Structures & Algorithms** | **10%** | **243** | Arrays, Linked Lists, Stacks, Queues, Trees, Binary Search Trees, Heaps, Graphs (BFS/DFS, Dijkstra), Sorting algorithms, Asymptotic Big-O analysis, and DP. |
+| 🔗 [04-Databases.pdf](./Subjects/Computing-Core/Database-Systems/04-Databases.pdf) | **Databases & SQL** | **10%** | **222** | Relational data models, SQL DDL/DML, complex multi-table Joins, Normalization (1NF through BCNF), Transactions, ACID properties, B-Tree Indexing, and ER diagrams. |
+| 🔗 [05-Software-Engineering.pdf](./Subjects/Computing-Core/Software-Engineering/05-Software-Engineering.pdf) | **Software Engineering** | **10%** | **206** | SDLC methodologies (Waterfall, Agile, Scrum, Kanban), Requirements Engineering, UML diagrams, Gang of Four (GoF) Design Patterns, Software Testing, and CI/CD. |
+| 🔗 [06-Web-Development.pdf](./Subjects/BS-Information-Technology/Web-Technologies/06-Web-Development.pdf) | **Web Development** | **10%** | **242** | HTML5 semantic elements, CSS3 Flexbox/Grid, JavaScript ES6+ engine & Event Loop, DOM manipulation, HTTP/HTTPS methods & status codes, REST APIs, and Web Security. |
+| 🔗 [07-Computer-Networks-and-Cloud-Computing.pdf](./Subjects/Computing-Core/Computer-Networks/07-Computer-Networks-and-Cloud-Computing.pdf) | **Computer Networks & Cloud Computing** | **10%** | **190** | OSI 7-Layer and TCP/IP protocol suites, IPv4/IPv6 addressing & CIDR subnetting, Routing algorithms, TCP vs UDP, DNS, DHCP, and Cloud Service Models (IaaS, PaaS, SaaS). |
+| 🔗 [08-AI-Machine-Learning-and-Data-Analytics.pdf](./Subjects/BS-Artificial-Intelligence/Machine-Learning/08-AI-Machine-Learning-and-Data-Analytics.pdf) | **AI, Machine Learning & Data Analytics** | **10%** | **221** | Search algorithms (A*, Minimax), Supervised vs Unsupervised learning, Evaluation metrics (Precision, Recall, F1, ROC-AUC), Overfitting/Underfitting, and Data Analysis with Pandas/NumPy. |
+| 🔗 [09-Operating-Systems.pdf](./Subjects/Computing-Core/Operating-Systems/09-Operating-Systems.pdf) | **Operating Systems** | **5%** | **133** | Processes vs Threads, CPU Scheduling (FCFS, SJF, Round Robin), Synchronization primitives, Deadlocks (Banker's Algorithm), Virtual Memory, and Paging. |
+| 🔗 [10-Cyber-Security.pdf](./Subjects/Computing-Core/Information-Security/10-Cyber-Security.pdf) | **Cyber Security** | **5%** | **155** | CIA Triad, Symmetric vs Asymmetric Cryptography (AES, RSA), Hashing (SHA, MD5), Network attacks (DDoS, MitM, Phishing), OWASP Top 10 vulnerabilities, and Firewalls. |
 
 ---
 
@@ -127,49 +127,49 @@ Use this interactive checklist to plan your preparation schedule and track your 
 - [ ] **01 - Problem Solving & Analytical Skills (20% Weightage)**
   - [ ] Study analytical reasoning patterns and logic trees
   - [ ] Review common traps, fallacies, and sequence shortcuts
-  - [ ] Solve all 320 Analytical MCQs in [01-Problem-Solving.pdf](./01-Problem-Solving.pdf)
+  - [ ] Solve all 320 Analytical MCQs in [01-Problem-Solving.pdf](./Subjects/Computing-Core/Problem-Solving/01-Problem-Solving.pdf)
   - [ ] Memorize the Problem Solving Revision Cheat Sheet
 - [ ] **02 - Programming Fundamentals (10% Weightage)**
   - [ ] Review C++, Java, and Python OOP concepts (Pillars, Pointers, Memory)
   - [ ] Practice code tracing on loops, recursion, and pass-by-reference
-  - [ ] Solve all 240 Programming MCQs in [02-Programming-Fundamentals.pdf](./02-Programming-Fundamentals.pdf)
+  - [ ] Solve all 240 Programming MCQs in [02-Programming-Fundamentals.pdf](./Subjects/Computing-Core/Programming-Fundamentals/02-Programming-Fundamentals.pdf)
   - [ ] Review the Programming Language Cheat Sheet
 
 ### Phase 2: Core Computer Science Foundations (30% of Total Score)
 - [ ] **03 - Data Structures & Algorithms (10% Weightage)**
   - [ ] Master asymptotic Big-O, Big-Omega, and Big-Theta notation
   - [ ] Revise Trees, Binary Search Trees, Heaps, and Graphs
-  - [ ] Solve all 243 DSA MCQs in [03-Data-Structures-and-Algorithms.pdf](./03-Data-Structures-and-Algorithms.pdf)
+  - [ ] Solve all 243 DSA MCQs in [03-Data-Structures-and-Algorithms.pdf](./Subjects/Computing-Core/Data-Structures/03-Data-Structures-and-Algorithms.pdf)
 - [ ] **04 - Databases & SQL (10% Weightage)**
   - [ ] Master Normal Forms (1NF, 2NF, 3NF, BCNF) and dependency rules
   - [ ] Practice complex SQL Joins, Aggregates, Group By, and Indexing
-  - [ ] Solve all 222 Database MCQs in [04-Databases.pdf](./04-Databases.pdf)
+  - [ ] Solve all 222 Database MCQs in [04-Databases.pdf](./Subjects/Computing-Core/Database-Systems/04-Databases.pdf)
 - [ ] **05 - Software Engineering (10% Weightage)**
   - [ ] Understand Agile/Scrum lifecycles, sprints, and role definitions
   - [ ] Review GoF Design Patterns (Singleton, Factory, Observer, Adapter)
-  - [ ] Solve all 206 Software Engineering MCQs in [05-Software-Engineering.pdf](./05-Software-Engineering.pdf)
+  - [ ] Solve all 206 Software Engineering MCQs in [05-Software-Engineering.pdf](./Subjects/Computing-Core/Software-Engineering/05-Software-Engineering.pdf)
 
 ### Phase 3: Systems, Networks & Emerging Tech (40% of Total Score)
 - [ ] **06 - Web Development (10% Weightage)**
   - [ ] Review HTML5 semantics, CSS Grid/Flexbox, JS Event Loop & Promises
   - [ ] Study HTTP headers, status codes (2xx, 3xx, 4xx, 5xx), and REST API constraints
-  - [ ] Solve all 242 Web Dev MCQs in [06-Web-Development.pdf](./06-Web-Development.pdf)
+  - [ ] Solve all 242 Web Dev MCQs in [06-Web-Development.pdf](./Subjects/BS-Information-Technology/Web-Technologies/06-Web-Development.pdf)
 - [ ] **07 - Computer Networks & Cloud Computing (10% Weightage)**
   - [ ] Calculate IPv4 CIDR subnet masks, usable host ranges, and network IDs
   - [ ] Study OSI vs TCP/IP layer protocols and cloud service tiers (IaaS, PaaS, SaaS)
-  - [ ] Solve all 190 Networks MCQs in [07-Computer-Networks-and-Cloud-Computing.pdf](./07-Computer-Networks-and-Cloud-Computing.pdf)
+  - [ ] Solve all 190 Networks MCQs in [07-Computer-Networks-and-Cloud-Computing.pdf](./Subjects/Computing-Core/Computer-Networks/07-Computer-Networks-and-Cloud-Computing.pdf)
 - [ ] **08 - AI, Machine Learning & Data Analytics (10% Weightage)**
   - [ ] Review classical AI search (A*, heuristic admissible criteria)
   - [ ] Learn Confusion Matrix calculations (Precision, Recall, F1, Accuracy)
-  - [ ] Solve all 221 AI & ML MCQs in [08-AI-Machine-Learning-and-Data-Analytics.pdf](./08-AI-Machine-Learning-and-Data-Analytics.pdf)
+  - [ ] Solve all 221 AI & ML MCQs in [08-AI-Machine-Learning-and-Data-Analytics.pdf](./Subjects/BS-Artificial-Intelligence/Machine-Learning/08-AI-Machine-Learning-and-Data-Analytics.pdf)
 - [ ] **09 - Operating Systems (5% Weightage)**
   - [ ] Review CPU Scheduling (SJF, Round Robin) and Deadlock Banker's Algorithm
   - [ ] Study Virtual Memory, Paging, Page Replacement (FIFO, LRU, Optimal)
-  - [ ] Solve all 133 OS MCQs in [09-Operating-Systems.pdf](./09-Operating-Systems.pdf)
+  - [ ] Solve all 133 OS MCQs in [09-Operating-Systems.pdf](./Subjects/Computing-Core/Operating-Systems/09-Operating-Systems.pdf)
 - [ ] **10 - Cyber Security (5% Weightage)**
   - [ ] Review Cryptography (Symmetric vs Asymmetric, RSA, AES, Hashing)
   - [ ] Understand common attacks and OWASP Top 10 web vulnerabilities
-  - [ ] Solve all 155 Security MCQs in [10-Cyber-Security.pdf](./10-Cyber-Security.pdf)
+  - [ ] Solve all 155 Security MCQs in [10-Cyber-Security.pdf](./Subjects/Computing-Core/Information-Security/10-Cyber-Security.pdf)
 
 ### Final Review & Mock Simulation
 - [ ] Complete rapid revision of all 10 subject cheat sheets
@@ -248,7 +248,7 @@ The exam is administered and conducted by the **Virtual University of Pakistan (
 
 ## 🌐 Recommended Online Practice Hubs
 
-In addition to the curated playlists and links in [00-Master-Resources.pdf](./00-Master-Resources.pdf), use these high-quality platforms for supplementary hands-on practice:
+In addition to the curated playlists and links in [00-Master-Resources.pdf](./Subjects/Computing-Core/Master-Resources/00-Master-Resources.pdf), use these high-quality platforms for supplementary hands-on practice:
 
 | Domain | Platform | Focus Area |
 |:---|:---|:---|
